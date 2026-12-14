@@ -1,0 +1,38 @@
+#pragma code_page(65001)
+
+#include "resource.h"
+#include <winver.h>
+
+IDI_APP_ICON ICON "app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "QuickSnip"
+            VALUE "FileDescription", "快截QuickSnip原生截屏工具"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "QuickSnip.exe"
+            VALUE "OriginalFilename", "QuickSnip.exe"
+            VALUE "ProductName", "QuickSnip"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

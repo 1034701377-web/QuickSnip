@@ -1,0 +1,16 @@
+build/
+build_*/
+out/
+.vs/
+test_artifacts/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.res
+*.log
+*.tmp
+settings.ini
